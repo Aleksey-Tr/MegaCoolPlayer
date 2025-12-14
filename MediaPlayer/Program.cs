@@ -1,4 +1,4 @@
-namespace MediaPlayer
+namespace Player
 {
     internal static class Program
     {

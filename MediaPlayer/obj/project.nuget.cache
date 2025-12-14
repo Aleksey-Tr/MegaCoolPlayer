@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "e10q8pDiroQ=",
+  "dgSpecHash": "LUvAkn6HZbs=",
   "success": true,
-  "projectFilePath": "C:\\Users\\user\\Мой диск\\ДВГУПС\\ТиМП\\курсовая\\MediaPlayer\\MediaPlayer.csproj",
+  "projectFilePath": "C:\\Users\\user\\Мой диск\\ДВГУПС\\ТиМП\\курсовая\\MediaPlayer\\Player.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\user\\.nuget\\packages\\libvlcsharp\\3.9.5\\libvlcsharp.3.9.5.nupkg.sha512",
     "C:\\Users\\user\\.nuget\\packages\\libvlcsharp.winforms\\3.9.5\\libvlcsharp.winforms.3.9.5.nupkg.sha512",
@@ -56,7 +56,8 @@
     "C:\\Users\\user\\.nuget\\packages\\system.text.encoding\\4.3.0\\system.text.encoding.4.3.0.nupkg.sha512",
     "C:\\Users\\user\\.nuget\\packages\\system.text.regularexpressions\\4.3.1\\system.text.regularexpressions.4.3.1.nupkg.sha512",
     "C:\\Users\\user\\.nuget\\packages\\system.threading\\4.3.0\\system.threading.4.3.0.nupkg.sha512",
-    "C:\\Users\\user\\.nuget\\packages\\system.threading.tasks\\4.3.0\\system.threading.tasks.4.3.0.nupkg.sha512"
+    "C:\\Users\\user\\.nuget\\packages\\system.threading.tasks\\4.3.0\\system.threading.tasks.4.3.0.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\videolan.libvlc.windows\\3.0.21\\videolan.libvlc.windows.3.0.21.nupkg.sha512"
   ],
   "logs": []
 }
